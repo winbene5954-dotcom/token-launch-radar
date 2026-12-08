@@ -1,0 +1,131 @@
+{
+  "title": "Token Launch Radar — dossier",
+  "generatedAt": "2026-11-27T00:00:00.000Z",
+  "methodology": {
+    "screen": "Protocols recorded as having no token and not being a wrapped/staked product of a tokenized protocol. Tokenized protocols and their wrapped/staked derivatives are excluded.",
+    "valuation": "implied = 0.6 * (TVL x category FDV/TVL multiple) + 0.4 * (annualised fees x 9); x1.15 if a points program is live, x0.90 if under 12 months old. Multiples: DEX 1.4, Lending 1.1, Perps 1.8, Bridges 1.6, Restaking 1.3, Yield 0.9, Options 2.0, Prediction 2.2.",
+    "score": "Score 0-100 is a min-max normalisation of a log blend of implied value, TVL, annualised fees and users, plus points/age bonuses, mapped to 45-98. Deterministic; re-running main.ts reproduces the same board.",
+    "provenance": "Watchlist compiled independently from public knowledge (Nov 2026). NOT the sealed DefiLlama snapshot from the make.fun kit — the kit was not used. TVL/fees/users are estimates for ranking; refresh from DefiLlama before relying on any single figure."
+  },
+  "totals": {
+    "rows": 120,
+    "totalTvlUsd": 6325000000,
+    "totalImpliedValueUsd": 9211180000,
+    "pointsPrograms": 55
+  },
+  "byCategory": {
+    "Prediction": {
+      "count": 7,
+      "tvlUsd": 639000000,
+      "impliedValueUsd": 1336680000
+    },
+    "Restaking": {
+      "count": 14,
+      "tvlUsd": 1617000000,
+      "impliedValueUsd": 2015830000
+    },
+    "Perps": {
+      "count": 18,
+      "tvlUsd": 641000000,
+      "impliedValueUsd": 1468540000
+    },
+    "Lending": {
+      "count": 20,
+      "tvlUsd": 706000000,
+      "impliedValueUsd": 927150000
+    },
+    "DEX": {
+      "count": 20,
+      "tvlUsd": 688000000,
+      "impliedValueUsd": 1064510000
+    },
+    "Yield": {
+      "count": 17,
+      "tvlUsd": 1473000000,
+      "impliedValueUsd": 1366230000
+    },
+    "Bridges": {
+      "count": 15,
+      "tvlUsd": 443000000,
+      "impliedValueUsd": 795040000
+    },
+    "Options": {
+      "count": 9,
+      "tvlUsd": 118000000,
+      "impliedValueUsd": 237200000
+    }
+  },
+  "top10": [
+    {
+      "rank": 1,
+      "name": "Polymarket",
+      "category": "Prediction",
+      "impliedValueUsd": 1053599999.9999999,
+      "score": 98
+    },
+    {
+      "rank": 2,
+      "name": "Symbiotic",
+      "category": "Restaking",
+      "impliedValueUsd": 515840000.00000006,
+      "score": 90
+    },
+    {
+      "rank": 3,
+      "name": "Paradex",
+      "category": "Perps",
+      "impliedValueUsd": 469480000,
+      "score": 90
+    },
+    {
+      "rank": 4,
+      "name": "MarginFi",
+      "category": "Lending",
+      "impliedValueUsd": 394270000,
+      "score": 90
+    },
+    {
+      "rank": 5,
+      "name": "Lombard",
+      "category": "Restaking",
+      "impliedValueUsd": 396340000,
+      "score": 87
+    },
+    {
+      "rank": 6,
+      "name": "Ekubo",
+      "category": "DEX",
+      "impliedValueUsd": 243600000,
+      "score": 82
+    },
+    {
+      "rank": 7,
+      "name": "Karak",
+      "category": "Restaking",
+      "impliedValueUsd": 231010000,
+      "score": 81
+    },
+    {
+      "rank": 8,
+      "name": "RabbitX",
+      "category": "Perps",
+      "impliedValueUsd": 198720000,
+      "score": 80
+    },
+    {
+      "rank": 9,
+      "name": "Reservoir",
+      "category": "Yield",
+      "impliedValueUsd": 191160000,
+      "score": 79
+    },
+    {
+      "rank": 10,
+      "name": "Mellow",
+      "category": "Restaking",
+      "impliedValueUsd": 189200000,
+      "score": 79
+    }
+  ],
+  "howToFarm": "Every row carries a farm plan (4 steps) and risks. Open a protocol in the dashboard detail view to see its plan."
+}
