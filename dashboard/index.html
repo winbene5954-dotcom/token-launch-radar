@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — @bene-win</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Token Launch Radar</h1>
+    <p class="sub">120 DeFi protocols with no token — ranked by what a launch would be worth. Built for the make.fun bounty · @bene-win</p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<main>
+  <section class="controls">
+    <input id="q" type="search" placeholder="Search protocol…" aria-label="Search protocol">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="chain" aria-label="Chain"><option value="">All chains</option></select>
+    <label class="chk"><input type="checkbox" id="pointsOnly"> Points program only</label>
+    <select id="sort" aria-label="Sort">
+      <option value="score">Sort: Radar score</option>
+      <option value="implied">Sort: Implied value</option>
+      <option value="tvl">Sort: TVL</option>
+      <option value="fees">Sort: Monthly fees</option>
+      <option value="users">Sort: Users (30d)</option>
+    </select>
+    <span class="count" id="count"></span>
+  </section>
+
+  <section class="board-wrap">
+    <table class="board">
+      <thead><tr>
+        <th>#</th><th>Protocol</th><th>Category</th><th>Chains</th>
+        <th class="num">TVL</th><th class="num">Fees / mo</th>
+        <th class="num">Implied value</th><th>Radar score</th><th></th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="empty" id="empty" hidden>No protocols match these filters.</p>
+  </section>
+
+  <section class="detail" id="detail" hidden>
+    <button class="close" id="closeDetail" aria-label="Close detail">×</button>
+    <div id="detailBody"></div>
+  </section>
+
+  <footer class="method">
+    <h2>How the ranking works</h2>
+    <p><strong>Screen:</strong> protocols recorded as having no token, and not a wrapped or staked product of a tokenized protocol. Tokenized protocols are excluded.</p>
+    <p><strong>Implied value:</strong> 0.6 × (TVL × category FDV/TVL multiple) + 0.4 × (annualised fees × 9); ×1.15 if a points program is live, ×0.90 if under 12 months old. Multiples — DEX 1.4, Lending 1.1, Perps 1.8, Bridges 1.6, Restaking 1.3, Yield 0.9, Options 2.0, Prediction 2.2 — reflect where comparable tokenized protocols trade.</p>
+    <p><strong>Score:</strong> log blend of implied value, TVL, fees and users, mapped to 45–98. Deterministic: re-running <code>main.ts</code> reproduces this board.</p>
+    <p><strong>Data:</strong> watchlist compiled independently from public knowledge (Nov 2026). Not the sealed DefiLlama snapshot. TVL / fees / users are estimates for ranking; refresh from DefiLlama before relying on any single figure. No network is used by this page.</p>
+  </footer>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
